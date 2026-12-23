@@ -47,7 +47,7 @@ ax.barh(df["Họ và tên"], df["Tong_ket"])
 ax.set_title("Biểu đồ điểm tổng kết của 10 sinh viên")
 ax.set_xlabel("Điểm tổng kết")
 ax.set_ylabel("Họ và tên")
-st.invert_yaxis()
+ax.invert_yaxis()
 st.pyplot(fig)
 st.caption("Nguyễn Thị Khánh Băng - MSSV: 045308003227")
 
