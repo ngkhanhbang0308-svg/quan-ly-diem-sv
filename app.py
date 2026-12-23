@@ -43,7 +43,7 @@ st.write("Điểm cuối kì:", sv_chon["Điểm cuối kì"])
 st.write("Điểm tổng kết:", sv_chon["Tong_ket"])
 st.write("Xếp loại:", sv_chon["Xep_loai"])
 fig, ax = plt.subplots()
-ax.barh(df["Họ và tên"], df["Tong_ket"]
+ax.barh(df["Họ và tên"], df["Tong_ket"])
 ax.set_title("Biểu đồ điểm tổng kết của 10 sinh viên")
 ax.set_xlabel("Điểm tổng kết")
 ax.set_ylabel("Họ và tên")
