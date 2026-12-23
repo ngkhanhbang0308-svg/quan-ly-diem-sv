@@ -34,7 +34,7 @@ st.write(f"Điểm tổng kết trung bình của lớp: {diem_tb:.2f}")
 st.write(f"Sinh viên có điểm cao nhất: {sv_cao_nhat['Họ và tên']} ({sv_cao_nhat['Tong_ket']}) điểm)")
 st.write(f"Sinh viên có điểm thấp nhất: {sv_thap_nhat['Họ và tên']} ({sv_thap_nhat['Tong_ket']}) điểm)")
 st.write(f"Số sinh viên đạt: {so_sv_dat}")
-ten_sv = st.selectbox("Chọn sinh viên:", df["Họ và tên])
+ten_sv = st.selectbox("Chọn sinh viên:", df["Họ và tên"])
 sv_chon = df[df["Họ và tên"] == ten_sv].iloc[0]
 st.write("Điểm chuyên cần:", sv_chon["Điểm chuyên cần"])
 st.write("Điểm giữa kì:", sv_chon["Điểm giữa kì"])
